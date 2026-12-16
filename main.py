@@ -11,6 +11,10 @@ from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user, login_user, register_user
 
+from load_data import ensure_database_ready
+
+ensure_database_ready()
+
 st.set_page_config(page_title="CST1510 Data App", layout="wide")
 init_session()
 
