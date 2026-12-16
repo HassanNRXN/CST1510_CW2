@@ -14,7 +14,7 @@ def ensure_database_ready():
 
     csv_file = DATA_FOLDER / "raw.csv"
     loaded_rows = None
-    if csv_file.exists() and count_records(conn) == 0:
+    if csv_file.exists():
         load_csv(conn, csv_file)
         loaded_rows = count_records(conn)
 
