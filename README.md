@@ -14,7 +14,7 @@ streamlit run main.py       # start the app
 ```
 
 To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and put your key in it.
-
+My Deployed Streamlit App URL: "https://cst1510cw2-h29dgwme5pckhnymvfzhpl.streamlit.app/"
 ## What is in it
 
 | File | Job |
